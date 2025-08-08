@@ -1,0 +1,3 @@
+To run the migrations only run this command
+
+schemachange --connections-file-path ./connections.toml --connection-name conn_dev  --create-change-history-table

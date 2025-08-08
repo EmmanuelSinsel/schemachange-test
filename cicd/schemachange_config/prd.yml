@@ -1,0 +1,23 @@
+config-version: 1
+
+root-folder: 'scripts'
+
+modules-folder: null
+
+snowflake-account: 'XM89987'
+
+snowflake-warehouse: 'COMPUTE_WH'
+
+create-change-history-table: false
+
+autocommit: false
+
+verbose: true
+
+Changed within each environment:
+
+snowflake-user: 'EMMANUELSINSEL'
+
+snowflake-role: 'ACCOUNTADMIN'
+
+change-history-table: 'UTILITY.SCHEMACHANGE.CHANGE_HISTORY'

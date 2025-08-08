@@ -1,0 +1,11 @@
+
+[conn_dev]
+account = "PXSMODG-XM89987"
+user = "EMMANUELSINSEL"
+password = "XXXXXXXXXXXXXXXX"
+role = "ACCOUNTADMIN"
+warehouse = "COMPUTE_WH"
+database = "TEST"
+schema = "TEST_SCHEMA"
+
+
