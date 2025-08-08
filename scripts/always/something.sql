@@ -1,0 +1,1 @@
+here can be a script that run every time the schema changes, such as updating views or other database objects that need to be refreshed or recreated.
